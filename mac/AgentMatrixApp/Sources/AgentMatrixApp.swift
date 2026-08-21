@@ -23,13 +23,14 @@ struct AgentMatrixApp: App {
         .menuBarExtraStyle(.window)
 
         Window("Matrix Simulator", id: "simulator") {
-            SimulatorView(
-                coordinator: runtime.coordinator,
-                transport: runtime.transport,
-                connectedDevice: runtime.connectedDeviceTester
-            )
+            SimulatorSceneContent(runtime: runtime)
         }
         .defaultSize(width: 920, height: 660)
+
+        Window("Animation Designer", id: "animation-designer") {
+            AnimationDesignerView()
+        }
+        .defaultSize(width: 860, height: 700)
 
         Window("DeskAgent Setup", id: "onboarding") {
             OnboardingSceneContent(runtime: runtime)
@@ -39,6 +40,20 @@ struct AgentMatrixApp: App {
         Settings {
             SettingsView(runtime: runtime)
         }
+    }
+}
+
+private struct SimulatorSceneContent: View {
+    @ObservedObject var runtime: AppRuntime
+    @Environment(\.openWindow) private var openWindow
+
+    var body: some View {
+        SimulatorView(
+            coordinator: runtime.coordinator,
+            transport: runtime.transport,
+            connectedDevice: runtime.connectedDeviceTester,
+            openAnimationDesigner: { openWindow(id: "animation-designer") }
+        )
     }
 }
 
@@ -89,6 +104,10 @@ private struct OnboardingSceneContent: View {
 #Preview("Menu Bar Label") {
     MenuBarLabel(coordinator: MatrixCoordinator(transport: SimulatorMatrixTransport()))
         .padding()
+}
+
+#Preview("Simulator Scene") {
+    SimulatorSceneContent(runtime: AppRuntime())
 }
 
 #Preview("Menu Bar Scene") {

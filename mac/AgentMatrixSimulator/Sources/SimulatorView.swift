@@ -12,14 +12,17 @@ public struct SimulatorView: View {
     @State private var renderedFrame = GeneratedAnimations.animation(for: .booting).frame(elapsedMilliseconds: 0)
     @State private var testTarget = SimulatorTestTarget.simulator
     @StateObject private var connectedDevice: ConnectedDeviceTester
+    private let openAnimationDesigner: () -> Void
 
     public init(
         coordinator: MatrixCoordinator,
         transport: SimulatorMatrixTransport,
-        connectedDevice: ConnectedDeviceTester
+        connectedDevice: ConnectedDeviceTester,
+        openAnimationDesigner: @escaping () -> Void = {}
     ) {
         self.coordinator = coordinator
         self.transport = transport
+        self.openAnimationDesigner = openAnimationDesigner
         _connectedDevice = StateObject(wrappedValue: connectedDevice)
         _selectedState = State(initialValue: coordinator.displayState)
     }
@@ -36,6 +39,9 @@ public struct SimulatorView: View {
                             .foregroundStyle(.secondary)
                     }
                     Spacer()
+                    Button(action: openAnimationDesigner) {
+                        Label("Design Animation", systemImage: "square.and.pencil")
+                    }
                     Label(renderedState.title, systemImage: renderedState.symbolName)
                         .foregroundStyle(renderedState == .error ? .red : .primary)
                 }

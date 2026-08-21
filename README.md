@@ -12,6 +12,8 @@ The software-first vertical slice is implemented:
 - Native SwiftUI menu-bar app, settings, and first-run onboarding.
 - Deterministic 5x5 matrix simulator with brightness and orientation controls;
   brightness defaults to 25% and is restored across app launches.
+- Frame-by-frame animation designer with state assignment, per-frame timing,
+  deterministic preview playback, and portable JSON export.
 - Virtual firmware with handshake, sequence acknowledgements, heartbeats, and
   fault injection.
 - Automatic USB serial routing with simulator mirroring and fallback.
@@ -48,6 +50,17 @@ and verifying the protocol.
 | Needs Input | Pulsing amber exclamation mark |
 | Finished | Green checkmark |
 | Error | Pulsing red X |
+
+## Animation Design
+
+Open **Matrix Simulator** and choose **Design Animation** to create an animation
+one 5x5 frame at a time. Assign one of DeskAgent's display states, choose whether
+the animation loops, set each frame's duration, and preview the complete result.
+
+**Export JSON** saves a self-contained design file with explicit colors and
+inactive pixels. Exporting does not replace the built-in app or firmware
+animations. The file is intended for review before updating the shared animation
+source, Swift representation, firmware frames, tests, and bundled UF2 together.
 
 ## Requirements
 

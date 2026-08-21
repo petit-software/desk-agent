@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		01963399F403EA8162D20A11 /* MatrixCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A81A365ED2826C955DA8D857 /* MatrixCoordinator.swift */; };
+		01A39D4154B3EE42E0FEA0D2 /* AnimationDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D95EC8F88A02EF9A69E3131 /* AnimationDesign.swift */; };
 		02FDE2ED9C14489F80A61729 /* ProtocolTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89DFC40C7638644FFDCE5513 /* ProtocolTests.swift */; };
 		085FEAA7E35C6753394DC737 /* AgentMatrixProtocol.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E00D954C0D3B679B3DB5F0BA /* AgentMatrixProtocol.framework */; };
 		0905720ACAA8155D0DC3D320 /* MatrixGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 792A20FD6863CF092660C75C /* MatrixGridView.swift */; };
@@ -19,6 +20,7 @@
 		1E648AA0A3FDED2A3E6B18A2 /* AgentMatrixProtocol.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E00D954C0D3B679B3DB5F0BA /* AgentMatrixProtocol.framework */; };
 		25C8A85F7E4415D77D6058BE /* CodexHookNormalizerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28ACDDF6EF9F7C166C1B3538 /* CodexHookNormalizerTests.swift */; };
 		3619B303284A40A9BC0F17D2 /* AgentMatrixProtocol.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = E00D954C0D3B679B3DB5F0BA /* AgentMatrixProtocol.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		3943546FCC5A3160709A3910 /* AnimationDesignTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C5837EAC927D2CB7EB433E9 /* AnimationDesignTests.swift */; };
 		39738CC5CCD68957466BDA18 /* AgentMatrixProtocol.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = E00D954C0D3B679B3DB5F0BA /* AgentMatrixProtocol.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		3BF896057B15E3B79CB0DFC6 /* GeneratedAnimations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C1F84AEBA1B761AA3BA87C3 /* GeneratedAnimations.swift */; };
 		3CEBE506C9BD230BACEA4CDD /* AgentMatrixApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4176BA2899BA7A8D04A95DCB /* AgentMatrixApp.swift */; };
@@ -46,6 +48,7 @@
 		A486F8C18D0BE5F5891D89B3 /* CodexHookNormalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A21F80F03FBD40050178D23 /* CodexHookNormalizer.swift */; };
 		A8512DF050EE7CC2A6577316 /* DisplayModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE68637071DFE330590859A2 /* DisplayModels.swift */; };
 		AEB12E7DB138CEAC63A9FEB5 /* DeskAgent.uf2 in Resources */ = {isa = PBXBuildFile; fileRef = DF25BD8859AF955D3019F725 /* DeskAgent.uf2 */; };
+		B47D61A946A0885F49EA4AA5 /* AnimationDesignerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C4E8A9E7409DB303DD3B3EF /* AnimationDesignerView.swift */; };
 		B941A9D17F40E3AC6EFF74C3 /* AgentMatrixSimulator.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1CBFCB467E05871FA6DF3378 /* AgentMatrixSimulator.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		BAA898DC61610BDC55177F1F /* UnixDatagram.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD0A39F2CE690E8F8217AA5 /* UnixDatagram.swift */; };
 		BDD98FD8AAC44D88D34C9869 /* AgentMatrixCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6F3496D741C28116CC082005 /* AgentMatrixCore.framework */; };
@@ -172,6 +175,7 @@
 /* Begin PBXFileReference section */
 		050613F2C35CB5C1333D247B /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		0AD0A39F2CE690E8F8217AA5 /* UnixDatagram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnixDatagram.swift; sourceTree = "<group>"; };
+		0D95EC8F88A02EF9A69E3131 /* AnimationDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationDesign.swift; sourceTree = "<group>"; };
 		0FACC59A15F864699CB7BC67 /* UF2FirmwareFlasherTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UF2FirmwareFlasherTests.swift; sourceTree = "<group>"; };
 		16D66D30249D1C72DAD7EE5C /* ws2812.pio */ = {isa = PBXFileReference; path = ws2812.pio; sourceTree = "<group>"; };
 		1875880F22F1D1DC36858532 /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
@@ -187,9 +191,11 @@
 		39CC4F96E96FCCE7DF9B34FC /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		3A27F39BF435D5FB0D7AB555 /* SimulatorMatrixTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulatorMatrixTransport.swift; sourceTree = "<group>"; };
 		3AFC4A7699AD7833CA927DCB /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		3C4E8A9E7409DB303DD3B3EF /* AnimationDesignerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationDesignerView.swift; sourceTree = "<group>"; };
 		4176BA2899BA7A8D04A95DCB /* AgentMatrixApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentMatrixApp.swift; sourceTree = "<group>"; };
 		468A9E7A775E077C471147B1 /* UF2FirmwareFlasher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UF2FirmwareFlasher.swift; sourceTree = "<group>"; };
 		4871464F1B8540204A0EA631 /* CodexIntegrationInstallerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodexIntegrationInstallerTests.swift; sourceTree = "<group>"; };
+		5C5837EAC927D2CB7EB433E9 /* AnimationDesignTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationDesignTests.swift; sourceTree = "<group>"; };
 		618922F4210F3C97E86F68FD /* project.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = project.yml; sourceTree = "<group>"; };
 		63AFDFF0F3625A6FF14873AD /* MatrixCoordinatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatrixCoordinatorTests.swift; sourceTree = "<group>"; };
 		68E579D78033B280F0802355 /* AgentMatrixHook */ = {isa = PBXFileReference; includeInIndex = 0; path = AgentMatrixHook; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -392,6 +398,7 @@
 		4EB806A785FD782B4E93AC0F /* Sources */ = {
 			isa = PBXGroup;
 			children = (
+				3C4E8A9E7409DB303DD3B3EF /* AnimationDesignerView.swift */,
 				6A3FCFBCF44F66F4D623D114 /* ConnectedDeviceTester.swift */,
 				25FEFF7AEB477C3CF9C771F6 /* FaultControlsView.swift */,
 				792A20FD6863CF092660C75C /* MatrixGridView.swift */,
@@ -429,6 +436,7 @@
 			isa = PBXGroup;
 			children = (
 				A7B23FA9A20B13530AB4450E /* AgentStateReducerTests.swift */,
+				5C5837EAC927D2CB7EB433E9 /* AnimationDesignTests.swift */,
 				28ACDDF6EF9F7C166C1B3538 /* CodexHookNormalizerTests.swift */,
 				4871464F1B8540204A0EA631 /* CodexIntegrationInstallerTests.swift */,
 				63AFDFF0F3625A6FF14873AD /* MatrixCoordinatorTests.swift */,
@@ -463,6 +471,7 @@
 			isa = PBXGroup;
 			children = (
 				1929243C3642B833F62BBDF9 /* AgentEvent.swift */,
+				0D95EC8F88A02EF9A69E3131 /* AnimationDesign.swift */,
 				DE68637071DFE330590859A2 /* DisplayModels.swift */,
 				7C1F84AEBA1B761AA3BA87C3 /* GeneratedAnimations.swift */,
 				2354370987E879E7E9311B4C /* MatrixProtocol.swift */,
@@ -702,6 +711,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B47D61A946A0885F49EA4AA5 /* AnimationDesignerView.swift in Sources */,
 				A447EB581A40F33D1D5F56CF /* ConnectedDeviceTester.swift in Sources */,
 				9AEB709FB57A2FAC540EFA46 /* FaultControlsView.swift in Sources */,
 				0905720ACAA8155D0DC3D320 /* MatrixGridView.swift in Sources */,
@@ -736,6 +746,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				6833B5B1D6FCFA4B6F87EC68 /* AgentStateReducerTests.swift in Sources */,
+				3943546FCC5A3160709A3910 /* AnimationDesignTests.swift in Sources */,
 				25C8A85F7E4415D77D6058BE /* CodexHookNormalizerTests.swift in Sources */,
 				63D7BB45D1B503749DDBCCF1 /* CodexIntegrationInstallerTests.swift in Sources */,
 				F86B784EDA5B8407AF3D4ACD /* MatrixCoordinatorTests.swift in Sources */,
@@ -752,6 +763,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				111E55921E9BF9BEBF4CD690 /* AgentEvent.swift in Sources */,
+				01A39D4154B3EE42E0FEA0D2 /* AnimationDesign.swift in Sources */,
 				A8512DF050EE7CC2A6577316 /* DisplayModels.swift in Sources */,
 				3BF896057B15E3B79CB0DFC6 /* GeneratedAnimations.swift in Sources */,
 				7DB65DA5D30CDA33A4C9324C /* MatrixProtocol.swift in Sources */,
